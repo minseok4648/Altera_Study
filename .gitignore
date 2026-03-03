@@ -52,4 +52,26 @@ Mkfile.old
 dkms.conf
 
 # debug information files
+
+# Quartus build files
+db/
+incremental_db/
+output_files/
+simulation/
+
+# Programming files
+*.sof
+*.pof
+*.jic
+*.rpd
+
+# Reports
+*.rpt
+*.summary
+*.sta.rpt
+
+# Backup
+*.bak
+*.qws
+
 *.dwo
